@@ -1,0 +1,9 @@
+{
+  "name": "btc-ledger-guard",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic, low-turnover BTC ledger trading strategy for make.fun",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": { "start": "node main.ts", "test": "node --test tests/*.test.ts" }
+}

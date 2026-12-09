@@ -1,0 +1,9 @@
+node_modules/
+.cache/
+coverage/
+*.log
+.env
+*.tar.gz
+transcripts/
+wallet*.json
+*keypair*.json
