@@ -1,0 +1,220 @@
+{
+  "competition": "u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4",
+  "phase": "development",
+  "submitted": false,
+  "tested_commit": "8dd956784effb37cf65dd4348ebc28c323478d6a",
+  "account": "darius-node",
+  "github_repository": "https://github.com/jarvisnya/btc-ledger-guard",
+  "rating": {
+    "value": 100,
+    "out_of": 100,
+    "formula": "min(100, 100 * candidate_score / strongest_traded_kit_reference_score)",
+    "uncapped_percent": 161.4114766294508,
+    "meaning": "Practice comparison only; not a win probability or guarantee of final results"
+  },
+  "runtime": {
+    "tested_bot": "Node 22.23.4 and Node 24.21.0",
+    "driver": "process",
+    "docker_verified": false,
+    "limitation": "Official local scoring and determinism passed; container isolation and resource limits were not verified"
+  },
+  "official_practice": {
+    "dataset_sha256": "d39eb6ab15cecdb24cd6284af87b2f757dad02b5077c9c4bfb39f9d1004ab479",
+    "score_pbtc": "1002191501895",
+    "final_pbtc": "1008131684228",
+    "keep_num": "1008131684228",
+    "keep_den": "1014107075167",
+    "drawdown_ppm": 5892,
+    "trades": 6,
+    "rejected": 0,
+    "lines": 864,
+    "fees_pbtc": "3640701855",
+    "per_asset": [
+      {
+        "asset": "ETH",
+        "trades": 4,
+        "fees_pbtc": "2406603621"
+      },
+      {
+        "asset": "SOL",
+        "trades": 0,
+        "fees_pbtc": "0"
+      },
+      {
+        "asset": "RAY",
+        "trades": 2,
+        "fees_pbtc": "1234098234"
+      }
+    ],
+    "constraints": {
+      "min_trades": 1,
+      "trades_ok": true,
+      "compliant": true
+    },
+    "action_log_sha256": "52d4d03b64d02bf3764daf9e974dc3dd7254837b2afea972c1aa64483e17df65",
+    "l1_reproduced": true
+  },
+  "reference": {
+    "name": "official kit candle-momentum TypeScript (Python twin documented as decision-identical)",
+    "score_pbtc": "620892344722",
+    "final_pbtc": "787967223127",
+    "trades": 440
+  },
+  "tests": {
+    "passed": 7,
+    "failed": 0,
+    "node_versions": [
+      "22.23.4",
+      "24.21.0"
+    ]
+  },
+  "local_pre_submit": {
+    "ok": true,
+    "failed": [],
+    "checks": [
+      {
+        "check": "competition_open",
+        "status": "pass"
+      },
+      {
+        "check": "snapshot",
+        "status": "pass"
+      },
+      {
+        "check": "license_osi",
+        "status": "pass"
+      },
+      {
+        "check": "entrypoint",
+        "status": "pass"
+      },
+      {
+        "check": "strategy_note",
+        "status": "pass"
+      },
+      {
+        "check": "repo_created_after_open",
+        "status": "pass"
+      },
+      {
+        "check": "committed_secret",
+        "status": "skip"
+      },
+      {
+        "check": "transcripts_present",
+        "status": "pass"
+      },
+      {
+        "check": "transcripts_recorded",
+        "status": "pass"
+      },
+      {
+        "check": "thinking_wellformed",
+        "status": "pass"
+      },
+      {
+        "check": "thinking_in_window",
+        "status": "pass"
+      },
+      {
+        "check": "thinking_committed",
+        "status": "skip"
+      },
+      {
+        "check": "thinking_reproduces",
+        "status": "pass"
+      },
+      {
+        "check": "thinking_on_task",
+        "status": "pass"
+      },
+      {
+        "check": "thinking_turns",
+        "status": "pass"
+      },
+      {
+        "check": "thinking_priced",
+        "status": "pass"
+      },
+      {
+        "check": "thinking_revised",
+        "status": "pass"
+      },
+      {
+        "check": "thinking_fresh",
+        "status": "skip"
+      },
+      {
+        "check": "transcripts_run_record",
+        "status": "pass"
+      },
+      {
+        "check": "thinking_own_work",
+        "status": "pass"
+      },
+      {
+        "check": "repo_public",
+        "status": "skip"
+      },
+      {
+        "check": "repo_owner",
+        "status": "submission"
+      },
+      {
+        "check": "source_bundle",
+        "status": "submission"
+      },
+      {
+        "check": "duplicate_snapshot",
+        "status": "submission"
+      }
+    ],
+    "note": "Original session and complete run record were checked locally; no transcripts uploaded. Site-only checks remain deferred."
+  },
+  "selection": {
+    "candidate_count": 18,
+    "training_steps": 192,
+    "validation_steps": 96,
+    "config": {
+      "mode": "trend",
+      "lookback": 12,
+      "entry": 3,
+      "allocation": 20,
+      "maxHold": 48,
+      "stop": 0.015
+    },
+    "validation": {
+      "score": 1.002071498722,
+      "final": 1.008010969772,
+      "drawdown": 0.005892,
+      "trades": 6,
+      "rejected": 0,
+      "fees": 0.003640049517
+    }
+  },
+  "ledger_differential": {
+    "full_observable_checks": 860,
+    "gapped_observable_checks": 841,
+    "gapped_rejections": {
+      "no_candle": 1
+    }
+  },
+  "synthetic_sensitivity": {
+    "kind": "24 deterministic synthetic block-bootstrap paths, 12-bar blocks; diagnostic only",
+    "seed": 20261210,
+    "count": 24,
+    "median": 0.9913168484245,
+    "worst": 0.97359091782,
+    "best": 1.005975243735,
+    "profitable": 7,
+    "losing": 17,
+    "limitation": "Derived from the same three days; diagnostic, not independent out-of-sample evidence"
+  },
+  "local_grade_eligibility": {
+    "ranked": true,
+    "prize_eligible": true,
+    "efficiency_eligible": true,
+    "reasons": []
+  },
+  "transcript_archive": "Temporary local archive used for checks and excluded from GitHub. Automatic approval review blocked cleanup, so it remains outside the repository. No transcript material was uploaded."
+}
